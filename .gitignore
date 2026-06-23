@@ -1,0 +1,4 @@
+.playwright-mcp/
+*.png
+.vercel/
+.DS_Store
